@@ -1,0 +1,7 @@
+# Secrets
+.env
+
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,170 @@
+[
+  {
+    "no": 1,
+    "type": "direct",
+    "query": "Metode pembayaran apa saja yang tersedia?",
+    "expected_faq_id": 17,
+    "retrieved_ids": [
+      17,
+      22,
+      20
+    ],
+    "top1_question": "Metode pembayaran apa saja yang tersedia?",
+    "scores": [
+      0.7703,
+      0.7132,
+      0.7118
+    ],
+    "top1_score": 0.7703,
+    "hit@1": true,
+    "hit@3": true,
+    "answer": "Halo Kak! \n\nKami mendukung beberapa metode pembayaran, yaitu transfer bank, kartu kredit/debit, e-wallet, dan pembayaran melalui minimarket rekanan.\n\nSumber: FAQ #17"
+  },
+  {
+    "no": 2,
+    "type": "direct",
+    "query": "Bagaimana cara membatalkan pesanan?",
+    "expected_faq_id": 3,
+    "retrieved_ids": [
+      3,
+      44,
+      6
+    ],
+    "top1_question": "Bagaimana cara membatalkan pesanan yang sudah dibuat?",
+    "scores": [
+      0.7569,
+      0.6667,
+      0.6598
+    ],
+    "top1_score": 0.7569,
+    "hit@1": true,
+    "hit@3": true,
+    "answer": "Halo Kak! \n\nPesanan dapat dibatalkan melalui halaman 'Pesanan Saya' selama statusnya masih 'Diproses'. Perlu diingat bahwa setelah status pesanan berubah menjadi 'Dikirim', pembatalan sudah tidak dapat dilakukan ya Kak.\n\nSumber: FAQ #3"
+  },
+  {
+    "no": 3,
+    "type": "paraphrase",
+    "query": "Duit saya kapan balik kalau barangnya udah saya retur?",
+    "expected_faq_id": 25,
+    "retrieved_ids": [
+      25,
+      27,
+      24
+    ],
+    "top1_question": "Berapa lama proses refund setelah pengembalian disetujui?",
+    "scores": [
+      0.8076,
+      0.7761,
+      0.7408
+    ],
+    "top1_score": 0.8076,
+    "hit@1": true,
+    "hit@3": true,
+    "answer": "Halo Kak! \n\nDana *refund* biasanya diproses dalam 3-7 hari kerja setelah barang dikembalikan diterima dan diverifikasi oleh penjual. Dana tersebut akan dikembalikan ke metode pembayaran awal atau ke saldo akun, tergantung pada opsi yang Kakak pilih saat pengajuan.\n\nSumber: FAQ #25, FAQ #27"
+  },
+  {
+    "no": 4,
+    "type": "paraphrase",
+    "query": "Aku lupa kata sandi, gimana caranya biar bisa masuk lagi?",
+    "expected_faq_id": 32,
+    "retrieved_ids": [
+      32,
+      55,
+      33
+    ],
+    "top1_question": "Saya lupa password akun, bagaimana cara mengaturnya ulang?",
+    "scores": [
+      0.7921,
+      0.7064,
+      0.6576
+    ],
+    "top1_score": 0.7921,
+    "hit@1": true,
+    "hit@3": true,
+    "answer": "Halo Kak! Untuk mengatasi lupa kata sandi agar Kakak bisa masuk kembali, silakan ikuti langkah-langkah berikut:\n\n1. Klik 'Lupa Password' pada halaman login.\n2. Masukkan email terdaftar.\n3. Ikuti instruksi reset password yang dikirim ke email Kakak.\n\nSumber: FAQ #32"
+  },
+  {
+    "no": 5,
+    "type": "paraphrase",
+    "query": "Bisa nggak belanjanya dibayar nyicil tiap bulan?",
+    "expected_faq_id": 20,
+    "retrieved_ids": [
+      20,
+      22,
+      17
+    ],
+    "top1_question": "Apakah saya bisa membayar dengan cicilan?",
+    "scores": [
+      0.75,
+      0.6981,
+      0.6706
+    ],
+    "top1_score": 0.75,
+    "hit@1": true,
+    "hit@3": true,
+    "answer": "Halo Kak, fitur cicilan tersedia untuk transaksi dengan kartu kredit tertentu pada nominal minimal yang ditentukan pihak bank. \n\nSumber: FAQ #20"
+  },
+  {
+    "no": 6,
+    "type": "paraphrase",
+    "query": "Kurirnya nganter barang tapi isinya beda sama yang saya beli",
+    "expected_faq_id": 54,
+    "retrieved_ids": [
+      54,
+      16,
+      10
+    ],
+    "top1_question": "Saya menerima barang yang salah, apa yang harus saya lakukan?",
+    "scores": [
+      0.7167,
+      0.6919,
+      0.6803
+    ],
+    "top1_score": 0.7167,
+    "hit@1": true,
+    "hit@3": true,
+    "answer": "Halo Kak, jika Kakak menerima barang yang tidak sesuai dengan pembelian, Kakak dapat mengikuti langkah berikut:\n\n1. Ajukan komplain 'Barang Tidak Sesuai' melalui menu Pesanan Saya.\n2. Sertakan foto barang yang diterima untuk mempercepat proses verifikasi.\n\nSumber: FAQ #54"
+  },
+  {
+    "no": 7,
+    "type": "out_of_kb",
+    "query": "Apakah bisa kirim barang ke luar negeri, misalnya ke Singapura?",
+    "expected_faq_id": null,
+    "retrieved_ids": [
+      15,
+      11,
+      13
+    ],
+    "top1_question": "Apakah bisa memilih jasa pengiriman sendiri saat checkout?",
+    "scores": [
+      0.6673,
+      0.6446,
+      0.6421
+    ],
+    "top1_score": 0.6673,
+    "hit@1": null,
+    "hit@3": null,
+    "answer": "Mohon maaf Kak, informasi tersebut belum tersedia di FAQ kami. Silakan hubungi customer service melalui live chat, email resmi, atau nomor telepon yang tertera di aplikasi.\n\nSumber: -"
+  },
+  {
+    "no": 8,
+    "type": "out_of_kb",
+    "query": "Bagaimana cara membuka toko dan menjadi penjual di platform ini?",
+    "expected_faq_id": null,
+    "retrieved_ids": [
+      1,
+      50,
+      31
+    ],
+    "top1_question": "Bagaimana cara melakukan pemesanan di platform ini?",
+    "scores": [
+      0.6814,
+      0.6609,
+      0.6502
+    ],
+    "top1_score": 0.6814,
+    "hit@1": null,
+    "hit@3": null,
+    "answer": "Mohon maaf, informasi tersebut belum tersedia di FAQ kami. Silakan hubungi customer service melalui live chat, email resmi, atau nomor telepon yang tertera di aplikasi.\n\nSumber: -"
+  }
+]
